@@ -57,7 +57,7 @@ teration | Milestone
 * Github Wiki for project documents.
 * Github Project for backlog, tasks, and work management.
 * Pydev IDE (Eclipse) for coding.
-* Add your own technology & tools. You should update this during the project if you add/change your tools.
+* *Add your own technology & tools. You should update this during the project if you add/change your tools*.
 
 ## Open Issues
 
