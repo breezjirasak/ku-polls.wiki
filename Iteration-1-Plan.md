@@ -44,3 +44,6 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 8. All code committed to Github on `iteration1` branch and merged into `master`.
 
 ## Retrospective Summary
+
+In this iteration I create a server and create a polls then create a model for the polls and make some questions to test the polls that can vote or not and customize the webpage. So, In this part make me know how to create polls in Django and make me know how to use basic Django, HTML, CSS.
+
