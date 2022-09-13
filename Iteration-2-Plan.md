@@ -10,3 +10,18 @@ Another objective is to externalize configuration data for security and portabil
 2. It can see that the vote is available or the polls is published or not.
 3. Raising an error if vote is not allowed.
 4. 
+
+# Tasks
+
+All tasks should be recorded on [Task Board for Iteration 2]().
+
+1. In the Question class, add an `end_date` attribute that is the ending date for voting and add two methods `is_published` and `can_vote`.
+2. Create unit tests for `is_published` and `can_vote`.
+3. Use the “Django Messages Framework” to pass and show the error message.
+4. If someone goes to the base URL of the web site, such as `http://localhost:port/`, redirect them to the polls index page.
+5. Allow visitor to view results without voting.
+6. Improve navigation between pages.
+7. Improve the appearance of voting results page.
+8. Externalize configuration data.
+9. Add correctly-formatted docstring comments to the models and views.
+10. Rerun unit tests from Iteration 1.
