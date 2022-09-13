@@ -39,3 +39,5 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 6. Using the coding standard and writing documentation
 
 # Retrospective Summary
+
+In this iterations, I create many feature following by tasks and make the page is more interested. All of this tasks make me more understandable about Django, HTML and also know about Django Messages Frame work. 
