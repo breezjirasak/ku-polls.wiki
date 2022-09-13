@@ -28,3 +28,14 @@ All tasks should be recorded on [Task Board for Iteration 2]().
 8. Externalize configuration data.
 9. Add correctly-formatted docstring comments to the models and views.
 10. Rerun unit tests from Iteration 1.
+
+# Evaluation Criteria
+
+1. The visitors are not allow to vote after end date.
+2. Have a good navigation between pages.
+3. Have a good appearance of voting results page.
+4. The visitors can see the result anytime.
+5. All unit test should be pass.
+6. Using the coding standard and writing documentation
+
+# Retrospective Summary
