@@ -16,7 +16,7 @@ Another objective is to externalize configuration data for security and portabil
 
 # Tasks
 
-All tasks should be recorded on [Task Board for Iteration 2](https://github.com/users/breezjirasak/projects/1/views/5).
+All tasks should be recorded on [Project Board for Iteration 2](https://github.com/users/breezjirasak/projects/1/views/5).
 
 1. In the Question class, add an `end_date` attribute that is the ending date for voting and add two methods `is_published` and `can_vote`.
 2. Create unit tests for `is_published` and `can_vote`.
