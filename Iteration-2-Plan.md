@@ -9,7 +9,10 @@ Another objective is to externalize configuration data for security and portabil
 1. The polls question can specify end date if there is no end date the polls can vote anytime.
 2. It can see that the vote is available or the polls is published or not.
 3. Raising an error if vote is not allowed.
-4. 
+4. If someone goes to the base URL of the web site. The visitor’s browser should show the actual polls URL
+5. The visitors can view results without voting.
+6. The visitors can go back to list of polls without voting also on the result page.
+7. The visitors has only one vote per question.
 
 # Tasks
 
