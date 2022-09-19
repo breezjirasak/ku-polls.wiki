@@ -17,6 +17,7 @@ Add user authentication and allow each user only 1 vote per poll.
 2. User can login and logout.
 3. User can signup.
 4. User can vote only one vote and user can change the vote.
-5. Write unit tests.
+5. Radio button for previous vote.
+6. Write unit tests.
 
 # Evaluation Criteria
