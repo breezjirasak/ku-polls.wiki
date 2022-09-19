@@ -23,3 +23,8 @@ All tasks should be recorded on [Project Board for Iteration 3](https://github.c
 6. Write unit tests.
 
 # Evaluation Criteria
+
+1. User can login and logout.
+2. User can register.
+3. User can change the vote and vote only one vote.
+4. All unites should be pass.
