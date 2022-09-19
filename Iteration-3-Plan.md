@@ -13,6 +13,8 @@ Add user authentication and allow each user only 1 vote per poll.
 
 # Tasks
 
+All tasks should be recorded on [Project Board for Iteration 3](https://github.com/users/breezjirasak/projects/1/views/6).
+
 1. Enable user authentication.
 2. User can login and logout.
 3. User can signup.
