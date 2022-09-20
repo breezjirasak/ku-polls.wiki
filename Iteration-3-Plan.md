@@ -28,3 +28,6 @@ All tasks should be recorded on [Project Board for Iteration 3](https://github.c
 2. User can register.
 3. User can change the vote and vote only one vote.
 4. All unites should be pass.
+
+# Retrospective Summary
+In this iteration, I enable user authentication. So, user can login, logout and register also. User can vote only one vote and user can change the vote. All of this make me more understandable about Django and make me know about user authentication.
