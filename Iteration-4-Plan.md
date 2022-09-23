@@ -5,3 +5,7 @@ The objective of this iteration is to produce an app that others can install and
 # Features
 
 # Tasks
+
+1. Creating Data Fixtures.
+2. Importing data from a file
+3. Creating a virtual
